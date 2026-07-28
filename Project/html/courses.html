@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses — Smart Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/base.css" />
+<link rel="stylesheet" href="../css/courses.css" />
+</head>
+<body>
+    <header class="navbar">
+  <div class="nav-inner">
+
+    <a href="../index.html" class="brand">Smart Learning Hub</a>
+
+    <nav class="nav-links">
+      <a href="../index.html" data-page="index.html">Home</a>
+      <a href="courses.html" data-page="courses.html">Courses</a>
+      <a href="quiz.html" data-page="quiz.html">Quiz</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+
+    <button class="nav-toggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</header>
+
+<main>
+ <section class="courses-toolbar reveal">
+  <input type="text" id="searchInput" placeholder="Search courses..." />
+
+  <div class="filter-chips">
+    <button class="chip active" data-category="all">All</button>
+    <button class="chip" data-category="Web Dev">Web Dev</button>
+    <button class="chip" data-category="Design">Design</button>
+    <button class="chip" data-category="Projects">Projects</button>
+  </div>
+</section>
+
+<section class="courses-grid reveal" id="coursesGrid">
+
+  <div class="course-card" data-category="Web Dev">
+    <div class="course-cover" style="background:rgb(52, 84, 209)">HTML</div>
+    <h3>HTML &amp; CSS Foundations</h3>
+    <p>Learn to structure and style pages using semantic HTML5 and modern CSS.</p>
+    <span class="course-tag">Beginner · 6 hrs</span>
+    <button
+    class="btn btn-primary view-btn"
+    data-title="HTML &amp; CSS Foundations"
+    data-level="Beginner"
+    data-duration="6 hrs"
+    data-points="HTML document structure|CSS box model, Flexbox &amp; Grid|Responsive design basics|Build your first landing page"
+  >
+    View Details
+  </button>
+  </div>
+
+  <div class="course-card" data-category="Web Dev">
+    <div class="course-cover" style="background:rgb(255, 182, 39)">JS</div>
+    <h3>JavaScript Essentials</h3>
+    <p>Master variables, functions, DOM manipulation and event handling.</p>
+    <span class="course-tag">Beginner · 8 hrs</span>
+     <button
+    class="btn btn-primary view-btn"
+    data-title="JavaScript Essentials"
+    data-level="Beginner"
+    data-duration="8 hrs"
+    data-points="Variables, data types &amp; operators|Functions and scope|DOM selection &amp; manipulation|Events and interactive UI"
+  >
+    View Details
+  </button>
+</div>
+  </div>
+
+  <div class="course-card" data-category="Design">
+    <div class="course-cover" style="background:rgb(47, 179, 128)">UI</div>
+    <h3>Responsive UI with Flexbox &amp; Grid</h3>
+    <p>Build adaptive, mobile-first layouts using modern CSS layout tools.</p>
+    <span class="course-tag">Intermediate · 5 hrs</span>
+    <button
+    class="btn btn-primary view-btn"
+    data-title="Responsive UI with Flexbox &amp; Grid"
+    data-level="Intermediate"
+    data-duration="5 hrs"
+    data-points="Flexbox axis &amp; alignment|CSS Grid tracks and areas|Mobile-first breakpoints|Real-world layout patterns"
+  >
+    View Details
+  </button>
+  </div>
+
+  <div class="course-card" data-category="Web Dev">
+    <div class="course-cover" style="background:rgb(52, 84, 209)">DOM</div>
+    <h3>DOM Manipulation Deep Dive</h3>
+    <p>Traversal, event delegation, and dynamic rendering, explained properly.</p>
+    <span class="course-tag">Intermediate · 7 hrs</span>
+     <button
+    class="btn btn-primary view-btn"
+    data-title="DOM Manipulation Deep Dive"
+    data-level="Intermediate"
+    data-duration="7 hrs"
+    data-points="Node traversal &amp; selection strategies|Event delegation patterns|Building UI with template literals|Performance-friendly DOM updates"
+  >
+    View Details
+  </button>
+  </div>
+
+  <div class="course-card" data-category="Design">
+    <div class="course-cover" style="background:rgb(225, 85, 89)">UX</div>
+    <h3>UI/UX Design Principles</h3>
+    <p>Color, typography, spacing and hierarchy for interfaces people enjoy.</p>
+    <span class="course-tag">Beginner · 4 hrs</span>
+    <button
+    class="btn btn-primary view-btn"
+    data-title="UI/UX Design Principles"
+    data-level="Beginner"
+    data-duration="4 hrs"
+    data-points="Color theory &amp; accessible contrast|Typography pairing &amp; scale|Spacing systems &amp; visual hierarchy|Prototyping a simple UI"
+  >
+    View Details
+  </button>
+  </div>
+
+  <div class="course-card" data-category="Projects">
+    <div class="course-cover" style="background:rgb(255, 182, 39)">QZ</div>
+    <h3>Building Interactive Quizzes</h3>
+    <p>Combine JS logic, timers and scoring to build a full quiz app.</p>
+    <span class="course-tag">Intermediate · 5 hrs</span>
+    <button
+    class="btn btn-primary view-btn"
+    data-title="Building Interactive Quizzes"
+    data-level="Intermediate"
+    data-duration="5 hrs"
+    data-points="Structuring question data|Scoring logic &amp; result screens|Adding a countdown timer|Saving results with localStorage"
+  >
+    View Details
+  </button>
+  </div>
+
+</section>
+
+<p id="noResults" style="display:none; text-align:center; color:var(--text-mute); padding:60px 0;">
+  No courses match your search.
+</p>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+    <h2 id="modalTitle"></h2>
+    <p class="modal-meta" id="modalMeta"></p>
+    <ul class="modal-points" id="modalPoints"></ul>
+  </div>
+</div>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+      <h3>Smart Learning Hub</h3>
+      <p>A practice-first platform for learning frontend development.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Learn</h4>
+      <a href="pages/courses.html">Courses</a>
+      <a href="pages/quiz.html">Quiz</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Company</h4>
+      <a href="pages/about.html">About</a>
+      <a href="pages/contact.html">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow</h4>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Faceboox"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://github.com/syedalaibaishtiaq-glitch/Gen-AI-with-MERN" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/syeda-laiba-ishtiaq-7784633b3/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="footer-bottom">© 2026 Smart Learning Hub. Built for learning.</p>
+
+
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/courses.js"></script>
+</body>
+</html>

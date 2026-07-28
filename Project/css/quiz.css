@@ -1,0 +1,93 @@
+.quiz-shell {
+  max-width: 640px;
+  margin: 60px auto 80px;
+  padding: 40px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(27, 42, 74, 0.08);
+}
+
+.quiz-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--text-mute);
+  margin-bottom: 20px;
+}
+
+.options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.option-btn {
+  padding: 14px 18px;
+  text-align: left;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: var(--card);
+  font-size: 0.95rem;
+}
+
+.option-btn.correct {
+  border-color: rgb(47, 179, 128);
+  background: rgba(47, 179, 128, 0.1);
+}
+
+.option-btn.wrong {
+  border-color: rgb(225, 85, 89);
+  background: rgba(225, 85, 89, 0.1);
+}
+
+.page-hero {
+  max-width: 700px;
+  margin: 60px auto 20px;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.page-hero h1 {
+  font-family: var(--font-heading);
+  color: var(--ink);
+  font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+  margin: 12px 0 12px;
+}
+
+.page-hero p {
+  color: var(--text-mute);
+}
+
+#startView {
+  text-align: center;
+}
+
+#startView h2 {
+  font-family: var(--font-heading);
+  color: var(--ink);
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+#startView p {
+  color: var(--text-mute);
+  margin-bottom: 8px;
+}
+
+#resumeNote {
+  color: var(--primary) !important;
+  font-weight: 600;
+  background: rgba(52, 84, 209, 0.08);
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin: 16px 0 24px !important;
+  font-size: 0.9rem;
+}
+
+#startBtn {
+  margin-top: 8px;
+  padding: 14px 36px;
+  font-size: 1rem;
+}

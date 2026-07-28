@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Smart Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/base.css" />
+<link rel="stylesheet" href="../css/contact.css" />
+</head>
+<body>
+    <header class="navbar">
+  <div class="nav-inner">
+
+    <a href="../index.html" class="brand">Smart Learning Hub</a>
+
+    <nav class="nav-links">
+      <a href="../index.html" data-page="index.html">Home</a>
+      <a href="courses.html" data-page="courses.html">Courses</a>
+      <a href="quiz.html" data-page="quiz.html">Quiz</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+
+    <button class="nav-toggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</header>
+
+<main>
+   <section class="contact-section">
+  <div class="section-head">
+    <span class="eyebrow">Get in touch</span>
+    <h2>We'd love to hear from you</h2>
+  </div>
+
+
+  <section class="auth-section">
+    <h3 style="font-family: var(--font-heading); color: var(--ink); margin-bottom: 16px;">Your Account</h3>
+  <div class="auth-tabs">
+    <button class="tab-btn active" data-tab="login">Log In</button>
+    <button class="tab-btn" data-tab="signup">Sign Up</button>
+  </div>
+
+  <form id="loginForm" class="auth-form" style="display:none;">
+    <div class="form-group">
+      <label for="loginEmail">Email</label>
+      <input type="email" id="loginEmail" placeholder="you@example.com" />
+    </div>
+    <div class="form-group">
+      <label for="loginPassword">Password</label>
+      <input type="password" id="loginPassword" placeholder="••••••••" />
+    </div>
+    <span class="error-msg" id="loginError"></span>
+    <button type="submit" class="btn btn-primary">Log In</button>
+  </form>
+
+  <form id="signupForm" class="auth-form" style="display:none;">
+    <div class="form-group">
+      <label for="signupName">Name</label>
+      <input type="text" id="signupName" placeholder="Your Name " />
+    </div>
+    <div class="form-group">
+      <label for="signupEmail">Email</label>
+      <input type="email" id="signupEmail" placeholder="abc@example.com" />
+    </div>
+    <div class="form-group">
+      <label for="signupPassword">Password</label>
+      <input type="password" id="signupPassword" placeholder="6+ characters" />
+    </div>
+    <span class="error-msg" id="signupError"></span>
+    <button type="submit" class="btn btn-primary">Create Account</button>
+  </form>
+
+  <p id="loggedInView" style="display:none;">
+    Welcome back, <strong id="loggedInName"></strong>! 
+    <button class="btn btn-outline" id="logoutBtn">Log Out</button>
+  </p>
+</section>
+
+  <form id="contactForm" class="contact-form" novalidate>
+
+    <div class="form-group">
+      <label for="nameField">Full Name</label>
+      <input type="text" id="nameField" placeholder="Your Name" />
+      <span class="error-msg" id="nameError"></span>
+    </div>
+
+    <div class="form-group">
+      <label for="emailField">Email</label>
+      <input type="email" id="emailField" placeholder="abc@example.com" />
+      <span class="error-msg" id="emailError"></span>
+    </div>
+
+    <div class="form-group">
+      <label for="messageField">Message</label>
+      <textarea id="messageField" placeholder="Tell us what's on your mind..."></textarea>
+      <span class="error-msg" id="messageError"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Send Message</button>
+
+    <p class="form-success" id="formSuccess">✓ Message sent successfully!</p>
+
+  </form>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+      <h3>Smart Learning Hub</h3>
+      <p>A practice-first platform for learning frontend development.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Learn</h4>
+      <a href="pages/courses.html">Courses</a>
+      <a href="pages/quiz.html">Quiz</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Company</h4>
+      <a href="pages/about.html">About</a>
+      <a href="pages/contact.html">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow</h4>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Faceboox"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://github.com/syedalaibaishtiaq-glitch/Gen-AI-with-MERN" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/syeda-laiba-ishtiaq-7784633b3/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="footer-bottom">© 2026 Smart Learning Hub. Built for learning.</p>
+
+
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/contact.js"></script>
+<script src="../js/auth.js"></script>
+
+</body>
+</html>
